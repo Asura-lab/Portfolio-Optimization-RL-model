@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONIOENCODING=utf-8 python -c ' *)",
+      "Bash(python -m training.walk_forward --mode full_10 --results-dir results/walk_forward)",
+      "Bash(tee results/walk_forward/wf_run.log)",
+      "Bash(Get-Content \"C:\\\\Users\\\\Acer\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Acer-Desktop-RL-Portfolio-Optimization\\\\0c759706-fe83-4b96-bac2-fcbfa92208e0\\\\tasks\\\\bq73sh20h.output\")",
+      "Bash(Select-Object -Last 80)"
+    ]
+  }
+}

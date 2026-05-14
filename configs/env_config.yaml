@@ -11,6 +11,21 @@ simple:
   simple_features: true
   random_start: true
 
+# Walk-forward + бүх 25 feature, 10 хөрөнгө (CPU-д хурдан)
+full_10:
+  tickers: [AAPL, MSFT, GOOGL, AMZN, NVDA, SPY, QQQ, JPM, GLD, TLT]
+  lookback: 20
+  episode_length: 252
+  transaction_cost: 0.001
+  slippage: 0.0005
+  alpha: 1.0
+  beta: 0.5
+  gamma: 0.3
+  simple_features: false
+  random_start: true
+  splits_dir: "data/splits"
+  processed_dir: "data/processed"
+
 # Бүрэн орчин — нарийн шагналын функц, бүх техник үзүүлэлт
 full:
   tickers: [AAPL, MSFT, GOOGL, AMZN, NVDA, META, JPM, BAC, GS, JNJ, UNH, PFE, XOM, CVX, SPY, QQQ, TLT, GLD]

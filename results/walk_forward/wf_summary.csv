@@ -1,0 +1,4 @@
+fold,val_sharpe,model_path,vec_normalize_path
+WF1,0.41536714362591254,models\walk_forward\WF1\best_model,models\walk_forward\WF1\vec_normalize.pkl
+WF2,1.3778901707377726,models\walk_forward\WF2\best_model,models\walk_forward\WF2\vec_normalize.pkl
+WF3,-0.19188668024074798,models\walk_forward\WF3\best_model,models\walk_forward\WF3\vec_normalize.pkl

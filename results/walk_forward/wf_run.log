@@ -1,0 +1,1856 @@
+C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.0.1)/charset_normalizer (3.4.5) doesn't match a supported version!
+  warnings.warn(
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 53-58: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 274, in run_walk_forward
+    logger.info("=== Walk-forward splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430 ===")
+Message: '=== Walk-forward splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430 ==='
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 42-47: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 62, in prepare_wf_splits
+    logger.info(f"[{name}] splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: '[WF1] splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 53: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 85, in prepare_wf_splits
+    logger.info(f"  [{name}/{split_type}] {len(tickers)} ticker \u2192 {out_dir}")
+Message: '  [WF1/train] 10 ticker \u2192 data\\splits\\wf1_train'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 51: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 85, in prepare_wf_splits
+    logger.info(f"  [{name}/{split_type}] {len(tickers)} ticker \u2192 {out_dir}")
+Message: '  [WF1/val] 10 ticker \u2192 data\\splits\\wf1_val'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 42-47: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 62, in prepare_wf_splits
+    logger.info(f"[{name}] splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: '[WF2] splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 53: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 85, in prepare_wf_splits
+    logger.info(f"  [{name}/{split_type}] {len(tickers)} ticker \u2192 {out_dir}")
+Message: '  [WF2/train] 10 ticker \u2192 data\\splits\\wf2_train'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 51: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 85, in prepare_wf_splits
+    logger.info(f"  [{name}/{split_type}] {len(tickers)} ticker \u2192 {out_dir}")
+Message: '  [WF2/val] 10 ticker \u2192 data\\splits\\wf2_val'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 42-47: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 62, in prepare_wf_splits
+    logger.info(f"[{name}] splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: '[WF3] splits \u0431\u044d\u043b\u0434\u044d\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 53: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 85, in prepare_wf_splits
+    logger.info(f"  [{name}/{split_type}] {len(tickers)} ticker \u2192 {out_dir}")
+Message: '  [WF3/train] 10 ticker \u2192 data\\splits\\wf3_train'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 51: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 275, in run_walk_forward
+    prepare_wf_splits(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 85, in prepare_wf_splits
+    logger.info(f"  [{name}/{split_type}] {len(tickers)} ticker \u2192 {out_dir}")
+Message: '  [WF3/val] 10 ticker \u2192 data\\splits\\wf3_val'
+Arguments: ()
+2026-05-14 10:36:30,232 INFO 
+==================================================
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 37-42: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 286, in run_walk_forward
+    logger.info(f"=== {window['name']} \u0441\u0443\u0440\u0433\u0430\u0436 \u0431\u0430\u0439\u043d\u0430 ===")
+Message: '=== WF1 \u0441\u0443\u0440\u0433\u0430\u0436 \u0431\u0430\u0439\u043d\u0430 ==='
+Arguments: ()
+2026-05-14 10:36:30,233 INFO   Train: 2010-01-01 – 2016-12-31
+2026-05-14 10:36:30,233 INFO   Val:   2017-01-01 – 2018-12-31
+2026-05-14 10:36:30,233 INFO ==================================================
+2026-05-14 10:36:30,254 INFO [WF1] train_ep_len=1741, val_ep_len=481
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf1_train] 1762 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf1_train] 1762 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf1_train] 1762 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf1_train] 1762 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 43-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 155, in train_fold
+    val_env = PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf1_val] 502 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 49-56: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 197, in train_fold
+    logger.info(f"[{name}] PPO {sum(p.numel() for p in model.policy.parameters()):,} \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 | {ppo_cfg['total_timesteps']:,} \u0430\u043b\u0445\u0430\u043c")
+Message: '[WF1] PPO 1,446,551 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 | 500,000 \u0430\u043b\u0445\u0430\u043c'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 65: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 218, in train_fold
+    model.learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\ppo\ppo.py", line 311, in learn
+    return super().learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 224, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 64, in _on_step
+    self._run_evaluation()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 113, in _run_evaluation
+    logger.info(
+Message: '  Step   80,000 | Val Sharpe: 0.415 \u2713 (best)'
+Arguments: ()
+2026-05-14 10:39:28,925 INFO   Step  160,000 | Val Sharpe: 0.309 (best: 0.415, no-improve: 20,000)
+2026-05-14 10:41:11,486 INFO   Step  240,000 | Val Sharpe: 0.267 (best: 0.415, no-improve: 40,000)
+2026-05-14 10:42:45,466 INFO   Step  320,000 | Val Sharpe: 0.186 (best: 0.415, no-improve: 60,000)
+2026-05-14 10:44:22,298 INFO   Step  400,000 | Val Sharpe: 0.179 (best: 0.415, no-improve: 80,000)
+2026-05-14 10:46:05,309 INFO   Step  480,000 | Val Sharpe: 0.014 (best: 0.415, no-improve: 100,000)
+ 100% ----------------------- 503,808/500,000  [ 0:09:58 < 0:00:00 , 751 it/s ]
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 60-62: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 230, in train_fold
+    logger.info(f"[{name}] Best Val Sharpe: {callback.best_sharpe:.3f} | \u043b\u043e\u0433: {log_path}")
+Message: '[WF1] Best Val Sharpe: 0.415 | \u043b\u043e\u0433: results\\walk_forward\\WF1\\training_log.csv'
+Arguments: ()
+2026-05-14 10:46:36,329 INFO Chromium init'ed with kwargs {}
+2026-05-14 10:46:36,330 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 10:46:36,330 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmp9v1fphde.
+2026-05-14 10:46:36,331 INFO Opening browser.
+2026-05-14 10:46:36,332 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmphit8w3s0.
+2026-05-14 10:46:36,332 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmphit8w3s0
+2026-05-14 10:46:36,567 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmp9v1fphde/index.html
+2026-05-14 10:46:37,580 INFO Getting tab from queue (has 1)
+2026-05-14 10:46:37,580 INFO Got 95B5
+2026-05-14 10:46:37,667 INFO Reloading tab 95B5 before return.
+2026-05-14 10:46:37,735 INFO Putting tab 95B5 back (queue size: 0).
+2026-05-14 10:46:37,735 INFO Waiting for all cleanups to finish.
+2026-05-14 10:46:37,735 INFO Exiting Kaleido.
+2026-05-14 10:46:37,736 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:46:37,736 INFO shutil.rmtree worked.
+2026-05-14 10:46:37,736 INFO Closing browser.
+2026-05-14 10:46:37,738 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:46:37,738 INFO shutil.rmtree worked.
+2026-05-14 10:46:37,738 INFO Closing browser.
+2026-05-14 10:46:37,738 INFO Cancelling tasks.
+2026-05-14 10:46:37,739 INFO Exiting Kaleido/Choreo.
+2026-05-14 10:46:37,863 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:46:37,863 INFO shutil.rmtree worked.
+2026-05-14 10:46:37,863 INFO Cancelling tasks.
+2026-05-14 10:46:37,863 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 233, in train_fold
+    plot_training_log(str(log_path), str(fold_dir), fold_name=name)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 229, in plot_training_log
+    _save_fig(fig, Path(out_dir) / name, "")
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF1\\training_log_WF1.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 233, in train_fold
+    plot_training_log(str(log_path), str(fold_dir), fold_name=name)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 229, in plot_training_log
+    _save_fig(fig, Path(out_dir) / name, "")
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF1\\training_log_WF1.html'
+Arguments: ()
+2026-05-14 10:46:37,867 INFO 
+==================================================
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 37-42: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 286, in run_walk_forward
+    logger.info(f"=== {window['name']} \u0441\u0443\u0440\u0433\u0430\u0436 \u0431\u0430\u0439\u043d\u0430 ===")
+Message: '=== WF2 \u0441\u0443\u0440\u0433\u0430\u0436 \u0431\u0430\u0439\u043d\u0430 ==='
+Arguments: ()
+2026-05-14 10:46:37,868 INFO   Train: 2010-01-01 – 2018-12-31
+2026-05-14 10:46:37,868 INFO   Val:   2019-01-01 – 2020-12-31
+2026-05-14 10:46:37,868 INFO ==================================================
+2026-05-14 10:46:37,877 INFO [WF2] train_ep_len=2243, val_ep_len=484
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf2_train] 2264 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+2026-05-14 10:46:38,016 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:46:38,017 INFO shutil.rmtree worked.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf2_train] 2264 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf2_train] 2264 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf2_train] 2264 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 43-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 155, in train_fold
+    val_env = PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf2_val] 505 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 49-56: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 197, in train_fold
+    logger.info(f"[{name}] PPO {sum(p.numel() for p in model.policy.parameters()):,} \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 | {ppo_cfg['total_timesteps']:,} \u0430\u043b\u0445\u0430\u043c")
+Message: '[WF2] PPO 1,446,551 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 | 500,000 \u0430\u043b\u0445\u0430\u043c'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 65: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 218, in train_fold
+    model.learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\ppo\ppo.py", line 311, in learn
+    return super().learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 224, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 64, in _on_step
+    self._run_evaluation()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 113, in _run_evaluation
+    logger.info(
+Message: '  Step   80,000 | Val Sharpe: 1.378 \u2713 (best)'
+Arguments: ()
+2026-05-14 10:49:37,180 INFO   Step  160,000 | Val Sharpe: 1.342 (best: 1.378, no-improve: 20,000)
+2026-05-14 10:51:16,230 INFO   Step  240,000 | Val Sharpe: 1.200 (best: 1.378, no-improve: 40,000)
+2026-05-14 10:52:50,272 INFO   Step  320,000 | Val Sharpe: 1.143 (best: 1.378, no-improve: 60,000)
+2026-05-14 10:54:33,790 INFO   Step  400,000 | Val Sharpe: 1.082 (best: 1.378, no-improve: 80,000)
+2026-05-14 10:56:18,236 INFO   Step  480,000 | Val Sharpe: 1.110 (best: 1.378, no-improve: 100,000)
+ 100% ----------------------- 503,808/500,000  [ 0:10:03 < 0:00:00 , 867 it/s ]
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 60-62: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 230, in train_fold
+    logger.info(f"[{name}] Best Val Sharpe: {callback.best_sharpe:.3f} | \u043b\u043e\u0433: {log_path}")
+Message: '[WF2] Best Val Sharpe: 1.378 | \u043b\u043e\u0433: results\\walk_forward\\WF2\\training_log.csv'
+Arguments: ()
+2026-05-14 10:56:46,471 INFO Chromium init'ed with kwargs {}
+2026-05-14 10:56:46,471 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 10:56:46,472 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmp5l0mpump.
+2026-05-14 10:56:46,473 INFO Opening browser.
+2026-05-14 10:56:46,473 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpp38606rv.
+2026-05-14 10:56:46,474 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmpp38606rv
+2026-05-14 10:56:46,684 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmp5l0mpump/index.html
+2026-05-14 10:56:47,695 INFO Getting tab from queue (has 1)
+2026-05-14 10:56:47,695 INFO Got 24DA
+2026-05-14 10:56:47,776 INFO Reloading tab 24DA before return.
+2026-05-14 10:56:47,838 INFO Putting tab 24DA back (queue size: 0).
+2026-05-14 10:56:47,838 INFO Waiting for all cleanups to finish.
+2026-05-14 10:56:47,838 INFO Exiting Kaleido.
+2026-05-14 10:56:47,839 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:56:47,839 INFO shutil.rmtree worked.
+2026-05-14 10:56:47,839 INFO Closing browser.
+2026-05-14 10:56:47,842 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:56:47,842 INFO shutil.rmtree worked.
+2026-05-14 10:56:47,843 INFO Closing browser.
+2026-05-14 10:56:47,843 INFO Cancelling tasks.
+2026-05-14 10:56:47,843 INFO Exiting Kaleido/Choreo.
+2026-05-14 10:56:47,969 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 10:56:47,969 INFO shutil.rmtree worked.
+2026-05-14 10:56:47,970 INFO Cancelling tasks.
+2026-05-14 10:56:47,970 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 233, in train_fold
+    plot_training_log(str(log_path), str(fold_dir), fold_name=name)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 229, in plot_training_log
+    _save_fig(fig, Path(out_dir) / name, "")
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF2\\training_log_WF2.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 233, in train_fold
+    plot_training_log(str(log_path), str(fold_dir), fold_name=name)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 229, in plot_training_log
+    _save_fig(fig, Path(out_dir) / name, "")
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF2\\training_log_WF2.html'
+Arguments: ()
+2026-05-14 10:56:47,973 INFO 
+==================================================
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 37-42: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 286, in run_walk_forward
+    logger.info(f"=== {window['name']} \u0441\u0443\u0440\u0433\u0430\u0436 \u0431\u0430\u0439\u043d\u0430 ===")
+Message: '=== WF3 \u0441\u0443\u0440\u0433\u0430\u0436 \u0431\u0430\u0439\u043d\u0430 ==='
+Arguments: ()
+2026-05-14 10:56:47,973 INFO   Train: 2010-01-01 – 2020-12-31
+2026-05-14 10:56:47,973 INFO   Val:   2021-01-01 – 2022-12-31
+2026-05-14 10:56:47,973 INFO ==================================================
+2026-05-14 10:56:47,999 INFO [WF3] train_ep_len=2748, val_ep_len=482
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf3_train] 2769 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf3_train] 2769 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf3_train] 2769 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 152, in train_fold
+    vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in __init__
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\vec_env\dummy_vec_env.py", line 31, in <listcomp>
+    self.envs = [_patch_env(fn()) for fn in env_fns]
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 137, in _make_train_env
+    return PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf3_train] 2769 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 43-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 155, in train_fold
+    val_env = PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[wf3_val] 503 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 49-56: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 197, in train_fold
+    logger.info(f"[{name}] PPO {sum(p.numel() for p in model.policy.parameters()):,} \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 | {ppo_cfg['total_timesteps']:,} \u0430\u043b\u0445\u0430\u043c")
+Message: '[WF3] PPO 1,446,551 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 | 500,000 \u0430\u043b\u0445\u0430\u043c'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 66: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 218, in train_fold
+    model.learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\ppo\ppo.py", line 311, in learn
+    return super().learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 224, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 64, in _on_step
+    self._run_evaluation()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 113, in _run_evaluation
+    logger.info(
+Message: '  Step   80,000 | Val Sharpe: -0.239 \u2713 (best)'
+Arguments: ()
+2026-05-14 11:00:09,247 INFO   Step  160,000 | Val Sharpe: -0.241 (best: -0.239, no-improve: 20,000)
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 66: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 218, in train_fold
+    model.learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\ppo\ppo.py", line 311, in learn
+    return super().learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 224, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 64, in _on_step
+    self._run_evaluation()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 113, in _run_evaluation
+    logger.info(
+Message: '  Step  240,000 | Val Sharpe: -0.216 \u2713 (best)'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 66: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 218, in train_fold
+    model.learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\ppo\ppo.py", line 311, in learn
+    return super().learn(
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 224, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\site-packages\stable_baselines3\common\callbacks.py", line 115, in on_step
+    return self._on_step()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 64, in _on_step
+    self._run_evaluation()
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\callbacks.py", line 113, in _run_evaluation
+    logger.info(
+Message: '  Step  320,000 | Val Sharpe: -0.192 \u2713 (best)'
+Arguments: ()
+2026-05-14 11:04:58,211 INFO   Step  400,000 | Val Sharpe: -0.252 (best: -0.192, no-improve: 20,000)
+2026-05-14 11:05:58,107 INFO   Step  480,000 | Val Sharpe: -0.309 (best: -0.192, no-improve: 40,000)
+ 100% --------------------- 503,808/500,000  [ 0:09:25 < 0:00:00 , 1,268 it/s ]
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 61-63: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 230, in train_fold
+    logger.info(f"[{name}] Best Val Sharpe: {callback.best_sharpe:.3f} | \u043b\u043e\u0433: {log_path}")
+Message: '[WF3] Best Val Sharpe: -0.192 | \u043b\u043e\u0433: results\\walk_forward\\WF3\\training_log.csv'
+Arguments: ()
+2026-05-14 11:06:17,503 INFO Chromium init'ed with kwargs {}
+2026-05-14 11:06:17,504 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 11:06:17,504 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpr40giiif.
+2026-05-14 11:06:17,505 INFO Opening browser.
+2026-05-14 11:06:17,506 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpxebnv_tq.
+2026-05-14 11:06:17,506 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmpxebnv_tq
+2026-05-14 11:06:17,704 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmpr40giiif/index.html
+2026-05-14 11:06:19,585 INFO Getting tab from queue (has 1)
+2026-05-14 11:06:19,585 INFO Got 3A5E
+2026-05-14 11:06:19,649 INFO Reloading tab 3A5E before return.
+2026-05-14 11:06:19,696 INFO Putting tab 3A5E back (queue size: 0).
+2026-05-14 11:06:19,697 INFO Waiting for all cleanups to finish.
+2026-05-14 11:06:19,697 INFO Exiting Kaleido.
+2026-05-14 11:06:19,697 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:19,698 INFO shutil.rmtree worked.
+2026-05-14 11:06:19,698 INFO Closing browser.
+2026-05-14 11:06:19,699 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:19,699 INFO shutil.rmtree worked.
+2026-05-14 11:06:19,699 INFO Closing browser.
+2026-05-14 11:06:19,699 INFO Cancelling tasks.
+2026-05-14 11:06:19,699 INFO Exiting Kaleido/Choreo.
+2026-05-14 11:06:19,796 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:19,796 INFO shutil.rmtree worked.
+2026-05-14 11:06:19,796 INFO Cancelling tasks.
+2026-05-14 11:06:19,796 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 233, in train_fold
+    plot_training_log(str(log_path), str(fold_dir), fold_name=name)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 229, in plot_training_log
+    _save_fig(fig, Path(out_dir) / name, "")
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3\\training_log_WF3.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 290, in run_walk_forward
+    result = train_fold(window, env_cfg, train_cfg, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 233, in train_fold
+    plot_training_log(str(log_path), str(fold_dir), fold_name=name)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 229, in plot_training_log
+    _save_fig(fig, Path(out_dir) / name, "")
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3\\training_log_WF3.html'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 44-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 296, in run_walk_forward
+    logger.info(f"\nWalk-forward \u0434\u04af\u043d:\n{wf_summary[['val_sharpe']].to_string()}")
+Message: '\nWalk-forward \u0434\u04af\u043d:\n      val_sharpe\nfold            \nWF1     0.415367\nWF2     1.377890\nWF3    -0.191887'
+Arguments: ()
+2026-05-14 11:06:19,805 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:19,805 INFO shutil.rmtree worked.
+2026-05-14 11:06:19,843 INFO Chromium init'ed with kwargs {}
+2026-05-14 11:06:19,844 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 11:06:19,844 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpbdafnbwv.
+2026-05-14 11:06:19,844 INFO Opening browser.
+2026-05-14 11:06:19,845 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpq27gthp0.
+2026-05-14 11:06:19,845 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmpq27gthp0
+2026-05-14 11:06:20,075 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmpbdafnbwv/index.html
+2026-05-14 11:06:21,170 INFO Getting tab from queue (has 1)
+2026-05-14 11:06:21,170 INFO Got 70E3
+2026-05-14 11:06:21,229 INFO Reloading tab 70E3 before return.
+2026-05-14 11:06:21,278 INFO Putting tab 70E3 back (queue size: 0).
+2026-05-14 11:06:21,279 INFO Waiting for all cleanups to finish.
+2026-05-14 11:06:21,279 INFO Exiting Kaleido.
+2026-05-14 11:06:21,279 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:21,280 INFO shutil.rmtree worked.
+2026-05-14 11:06:21,280 INFO Closing browser.
+2026-05-14 11:06:21,281 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:21,281 INFO shutil.rmtree worked.
+2026-05-14 11:06:21,281 INFO Closing browser.
+2026-05-14 11:06:21,281 INFO Cancelling tasks.
+2026-05-14 11:06:21,281 INFO Exiting Kaleido/Choreo.
+2026-05-14 11:06:21,359 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:21,359 INFO shutil.rmtree worked.
+2026-05-14 11:06:21,359 INFO Cancelling tasks.
+2026-05-14 11:06:21,359 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 297, in run_walk_forward
+    plot_wf_summary(wf_summary, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 199, in plot_wf_summary
+    _save_fig(fig, Path(out_dir) / "wf_summary", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\wf_summary.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 297, in run_walk_forward
+    plot_wf_summary(wf_summary, results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 199, in plot_wf_summary
+    _save_fig(fig, Path(out_dir) / "wf_summary", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\wf_summary.html'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 39-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 300, in run_walk_forward
+    logger.info("\n=== WF3 \u0437\u0430\u0433\u0432\u0430\u0440\u044b\u0433 test split (2021-2024) \u0434\u044d\u044d\u0440 \u04af\u043d\u044d\u043b\u0436 \u0431\u0430\u0439\u043d\u0430 ===")
+Message: '\n=== WF3 \u0437\u0430\u0433\u0432\u0430\u0440\u044b\u0433 test split (2021-2024) \u0434\u044d\u044d\u0440 \u04af\u043d\u044d\u043b\u0436 \u0431\u0430\u0439\u043d\u0430 ==='
+Arguments: ()
+2026-05-14 11:06:21,484 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:21,484 INFO shutil.rmtree worked.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 38-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 217, in compare_all
+    logger.info("RL Agent \u0430\u0436\u0438\u043b\u043b\u0443\u0443\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: 'RL Agent \u0430\u0436\u0438\u043b\u043b\u0443\u0443\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 41-44: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 218, in compare_all
+    agent_values, weights_df = run_agent(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 59, in run_agent
+    env = PortfolioEnv(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 66, in __init__
+    self._load_data(splits_dir, processed_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\envs\portfolio_env.py", line 121, in _load_data
+    logger.info(
+Message: '[test] 1004 \u04e9\u0434\u04e9\u0440 | 10 \u0445\u04e9\u0440\u04e9\u043d\u0433\u04e9 | 25 feature'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 47-53: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 218, in compare_all
+    agent_values, weights_df = run_agent(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 89, in run_agent
+    logger.info(f"RL Agent backtest \u0434\u0443\u0443\u0441\u043b\u0430\u0430: {len(values)} \u04e9\u0434\u04e9\u0440")
+Message: 'RL Agent backtest \u0434\u0443\u0443\u0441\u043b\u0430\u0430: 984 \u04e9\u0434\u04e9\u0440'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 40-47: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 224, in compare_all
+    logger.info("Buy & Hold \u0442\u043e\u043e\u0446\u043e\u043e\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: 'Buy & Hold \u0442\u043e\u043e\u0446\u043e\u043e\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 42-49: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 227, in compare_all
+    logger.info("Equal Weight \u0442\u043e\u043e\u0446\u043e\u043e\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: 'Equal Weight \u0442\u043e\u043e\u0446\u043e\u043e\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 39-46: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 230, in compare_all
+    logger.info("Markowitz \u0442\u043e\u043e\u0446\u043e\u043e\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...")
+Message: 'Markowitz \u0442\u043e\u043e\u0446\u043e\u043e\u043b\u0436 \u0431\u0430\u0439\u043d\u0430...'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-39: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 305, in run_walk_forward
+    metrics_df, equity_dict, weights_df = compare_all(
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\backtest.py", line 239, in compare_all
+    logger.info("\u0425\u0430\u0440\u044c\u0446\u0443\u0443\u043b\u0430\u043b\u0442 \u0434\u0443\u0443\u0441\u043b\u0430\u0430")
+Message: '\u0425\u0430\u0440\u044c\u0446\u0443\u0443\u043b\u0430\u043b\u0442 \u0434\u0443\u0443\u0441\u043b\u0430\u0430'
+Arguments: ()
+2026-05-14 11:06:22,509 INFO Chromium init'ed with kwargs {}
+2026-05-14 11:06:22,510 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 11:06:22,510 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpwv0m03d4.
+2026-05-14 11:06:22,510 INFO Opening browser.
+2026-05-14 11:06:22,511 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmp5zlpwgk3.
+2026-05-14 11:06:22,511 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmp5zlpwgk3
+2026-05-14 11:06:22,683 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmpwv0m03d4/index.html
+2026-05-14 11:06:24,599 INFO Getting tab from queue (has 1)
+2026-05-14 11:06:24,599 INFO Got 9B13
+2026-05-14 11:06:24,690 INFO Reloading tab 9B13 before return.
+2026-05-14 11:06:24,738 INFO Putting tab 9B13 back (queue size: 0).
+2026-05-14 11:06:24,738 INFO Waiting for all cleanups to finish.
+2026-05-14 11:06:24,738 INFO Exiting Kaleido.
+2026-05-14 11:06:24,739 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:24,739 INFO shutil.rmtree worked.
+2026-05-14 11:06:24,739 INFO Closing browser.
+2026-05-14 11:06:24,740 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:24,740 INFO shutil.rmtree worked.
+2026-05-14 11:06:24,740 INFO Closing browser.
+2026-05-14 11:06:24,740 INFO Cancelling tasks.
+2026-05-14 11:06:24,740 INFO Exiting Kaleido/Choreo.
+2026-05-14 11:06:24,822 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:24,823 INFO shutil.rmtree worked.
+2026-05-14 11:06:24,823 INFO Cancelling tasks.
+2026-05-14 11:06:24,823 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 243, in save_backtest_report
+    plot_equity_curves(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 75, in plot_equity_curves
+    _save_fig(fig, Path(out_dir) / "equity_curves", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\equity_curves.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 243, in save_backtest_report
+    plot_equity_curves(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 75, in plot_equity_curves
+    _save_fig(fig, Path(out_dir) / "equity_curves", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\equity_curves.html'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 243, in save_backtest_report
+    plot_equity_curves(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 76, in plot_equity_curves
+    _plot_equity_curves_mpl(equity, out_dir, title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 94, in _plot_equity_curves_mpl
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\equity_curves_mpl.png'
+Arguments: ()
+2026-05-14 11:06:24,977 INFO Chromium init'ed with kwargs {}
+2026-05-14 11:06:24,977 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 11:06:24,977 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpgb6ywzq4.
+2026-05-14 11:06:24,978 INFO Opening browser.
+2026-05-14 11:06:24,978 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmprtglv_bm.
+2026-05-14 11:06:24,978 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmprtglv_bm
+2026-05-14 11:06:25,151 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmpgb6ywzq4/index.html
+2026-05-14 11:06:26,148 INFO Getting tab from queue (has 1)
+2026-05-14 11:06:26,148 INFO Got 20CF
+2026-05-14 11:06:26,249 INFO Reloading tab 20CF before return.
+2026-05-14 11:06:26,297 INFO Putting tab 20CF back (queue size: 0).
+2026-05-14 11:06:26,297 INFO Waiting for all cleanups to finish.
+2026-05-14 11:06:26,297 INFO Exiting Kaleido.
+2026-05-14 11:06:26,297 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:26,298 INFO shutil.rmtree worked.
+2026-05-14 11:06:26,298 INFO Closing browser.
+2026-05-14 11:06:26,298 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:26,299 INFO shutil.rmtree worked.
+2026-05-14 11:06:26,299 INFO Closing browser.
+2026-05-14 11:06:26,299 INFO Cancelling tasks.
+2026-05-14 11:06:26,299 INFO Exiting Kaleido/Choreo.
+2026-05-14 11:06:26,370 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:26,371 INFO shutil.rmtree worked.
+2026-05-14 11:06:26,371 INFO Cancelling tasks.
+2026-05-14 11:06:26,371 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 244, in save_backtest_report
+    plot_drawdown(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 118, in plot_drawdown
+    _save_fig(fig, Path(out_dir) / "drawdown", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\drawdown.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 244, in save_backtest_report
+    plot_drawdown(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 118, in plot_drawdown
+    _save_fig(fig, Path(out_dir) / "drawdown", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\drawdown.html'
+Arguments: ()
+2026-05-14 11:06:26,413 INFO Chromium init'ed with kwargs {}
+2026-05-14 11:06:26,413 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 11:06:26,413 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpyu7obc08.
+2026-05-14 11:06:26,414 INFO Opening browser.
+2026-05-14 11:06:26,414 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpmd34fwab.
+2026-05-14 11:06:26,414 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmpmd34fwab
+2026-05-14 11:06:26,586 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmpyu7obc08/index.html
+2026-05-14 11:06:28,209 INFO Getting tab from queue (has 1)
+2026-05-14 11:06:28,209 INFO Got F196
+2026-05-14 11:06:28,315 INFO Reloading tab F196 before return.
+2026-05-14 11:06:28,364 INFO Putting tab F196 back (queue size: 0).
+2026-05-14 11:06:28,364 INFO Waiting for all cleanups to finish.
+2026-05-14 11:06:28,364 INFO Exiting Kaleido.
+2026-05-14 11:06:28,365 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:28,365 INFO shutil.rmtree worked.
+2026-05-14 11:06:28,365 INFO Closing browser.
+2026-05-14 11:06:28,366 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:28,366 INFO shutil.rmtree worked.
+2026-05-14 11:06:28,366 INFO Closing browser.
+2026-05-14 11:06:28,366 INFO Cancelling tasks.
+2026-05-14 11:06:28,366 INFO Exiting Kaleido/Choreo.
+2026-05-14 11:06:28,449 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:28,449 INFO shutil.rmtree worked.
+2026-05-14 11:06:28,449 INFO Cancelling tasks.
+2026-05-14 11:06:28,449 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 245, in save_backtest_report
+    plot_rolling_sharpe(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 144, in plot_rolling_sharpe
+    _save_fig(fig, Path(out_dir) / "rolling_sharpe", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\rolling_sharpe.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 245, in save_backtest_report
+    plot_rolling_sharpe(equity, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 144, in plot_rolling_sharpe
+    _save_fig(fig, Path(out_dir) / "rolling_sharpe", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\rolling_sharpe.html'
+Arguments: ()
+2026-05-14 11:06:28,487 INFO Chromium init'ed with kwargs {}
+2026-05-14 11:06:28,487 INFO Found chromium path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-05-14 11:06:28,488 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpr55ubv5t.
+2026-05-14 11:06:28,488 INFO Opening browser.
+2026-05-14 11:06:28,489 INFO Temp directory created: C:\Users\Acer\AppData\Local\Temp\tmpyaleq8op.
+2026-05-14 11:06:28,489 INFO Temporary directory at: C:\Users\Acer\AppData\Local\Temp\tmpyaleq8op
+2026-05-14 11:06:28,653 INFO Conforming 1 to file:///C:/Users/Acer/AppData/Local/Temp/tmpr55ubv5t/index.html
+2026-05-14 11:06:30,340 INFO Getting tab from queue (has 1)
+2026-05-14 11:06:30,340 INFO Got C45A
+2026-05-14 11:06:30,530 INFO Reloading tab C45A before return.
+2026-05-14 11:06:30,574 INFO Putting tab C45A back (queue size: 0).
+2026-05-14 11:06:30,574 INFO Waiting for all cleanups to finish.
+2026-05-14 11:06:30,574 INFO Exiting Kaleido.
+2026-05-14 11:06:30,574 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,574 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,574 INFO Closing browser.
+2026-05-14 11:06:30,575 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,575 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,575 INFO Closing browser.
+2026-05-14 11:06:30,575 INFO Cancelling tasks.
+2026-05-14 11:06:30,575 INFO Exiting Kaleido/Choreo.
+2026-05-14 11:06:30,656 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,656 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,656 INFO Cancelling tasks.
+2026-05-14 11:06:30,656 INFO Exiting Kaleido/Choreo.
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 246, in save_backtest_report
+    plot_weights(weights_df, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 171, in plot_weights
+    _save_fig(fig, Path(out_dir) / "weights_allocation", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 47, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.png')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\weights_allocation.png'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 246, in save_backtest_report
+    plot_weights(weights_df, out_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 171, in plot_weights
+    _save_fig(fig, Path(out_dir) / "weights_allocation", title)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 50, in _save_fig
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {path.with_suffix('.html')}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\weights_allocation.html'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 251, in save_backtest_report
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {metrics_csv}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\metrics_comparison.csv'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 255, in save_backtest_report
+    logger.info(f"\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: {weights_csv}")
+Message: '\u0425\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430: results\\walk_forward\\WF3_test\\weights_history.csv'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-31: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 324, in run_walk_forward
+    save_backtest_report(equity_dict, weights_df, metrics_df, out_dir=test_out)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\evaluation\plots.py", line 257, in save_backtest_report
+    logger.info(f"\u0411\u04af\u0445 \u0442\u0430\u0439\u043b\u0430\u043d \u0445\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430 \u2192 {out_dir}/")
+Message: '\u0411\u04af\u0445 \u0442\u0430\u0439\u043b\u0430\u043d \u0445\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430 \u2192 results\\walk_forward\\WF3_test/'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 35-41: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 326, in run_walk_forward
+    logger.info(f"\n=== \u0414\u04af\u0433\u043d\u044d\u043b\u0442 ===")
+Message: '\n=== \u0414\u04af\u0433\u043d\u044d\u043b\u0442 ==='
+Arguments: ()
+2026-05-14 11:06:30,667 INFO 
+              total_return      cagr  volatility    sharpe   sortino  max_drawdown    calmar    var_95   cvar_95  hit_rate     alpha  info_ratio
+RL Agent          0.728235  0.150402    0.174769  0.775626  1.127048     -0.321558  0.467728 -0.018957 -0.024709  0.542218 -0.115664   -0.397468
+Buy & Hold        1.559755  0.266066    0.231331  1.050312  1.595781     -0.355595  0.748226 -0.023109 -0.031234  0.533400  0.000000    0.000000
+Equal Weight      1.061857  0.199161    0.193378  0.933671  1.356889     -0.328934  0.605475 -0.020159 -0.027042  0.550349 -0.066904   -0.944434
+Markowitz         2.636362  0.382691    0.304075  1.152594  1.847816     -0.455114  0.840869 -0.028553 -0.038813  0.541376  0.116626    0.903576
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\Acer\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 31-33: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 339, in <module>
+    run_walk_forward(env_mode=args.mode, results_dir=args.results_dir)
+  File "C:\Users\Acer\Desktop\RL\Portfolio_Optimization\training\walk_forward.py", line 328, in run_walk_forward
+    logger.info(f"\n\u0411\u04af\u0445 \u04af\u0440 \u0434\u04af\u043d \u0445\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430 \u2192 {results_dir}/")
+Message: '\n\u0411\u04af\u0445 \u04af\u0440 \u0434\u04af\u043d \u0445\u0430\u0434\u0433\u0430\u043b\u043b\u0430\u0430 \u2192 results/walk_forward/'
+Arguments: ()
+2026-05-14 11:06:30,824 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,824 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,825 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,825 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,825 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,825 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,825 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,825 INFO shutil.rmtree worked.
+2026-05-14 11:06:30,825 INFO TemporaryDirectory.cleanup() worked.
+2026-05-14 11:06:30,825 INFO shutil.rmtree worked.
