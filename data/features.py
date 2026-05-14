@@ -102,6 +102,32 @@ def compute_features_for_ticker(
     return features
 
 
+def build_macro_features(
+    macro_df: pd.DataFrame,
+    norm_window: int = 252,
+) -> pd.DataFrame:
+    """VIX болон yield curve-ийн macro feature-ийг тооцоолж нормализаци хийнэ."""
+    result: dict[str, pd.Series] = {}
+
+    if "vix_raw" in macro_df.columns:
+        vix = macro_df["vix_raw"]
+        result["vix"] = rolling_zscore(vix, norm_window)
+        result["vix_change_20d"] = rolling_zscore(vix.diff(20), norm_window)
+
+    if "yield_10y_raw" in macro_df.columns:
+        y10 = macro_df["yield_10y_raw"]
+        result["yield_10y"] = rolling_zscore(y10, norm_window)
+        # Positive = rising rates environment; negative = falling rates
+        result["rate_trend_60d"] = rolling_zscore(y10.diff(60), norm_window)
+
+    if "yield_10y_raw" in macro_df.columns and "yield_3m_raw" in macro_df.columns:
+        spread = macro_df["yield_10y_raw"] - macro_df["yield_3m_raw"]
+        result["yield_spread"] = rolling_zscore(spread, norm_window)
+        result["yield_spread_change_20d"] = rolling_zscore(spread.diff(20), norm_window)
+
+    return pd.DataFrame(result, index=macro_df.index)
+
+
 def compute_cross_correlation(
     tickers: list[str],
     processed_dir: str = "data/processed",
@@ -136,23 +162,40 @@ def build_feature_dataset(
     engineered_dir: str = "data/engineered",
     norm_window: int = 252,
     corr_window: int = 60,
+    macro_path: str | None = "data/raw/macro.parquet",
 ) -> None:
     """Бүх тикерийн feature-ийг тооцоолж engineered хавтасанд хадгална."""
     out = Path(engineered_dir)
     out.mkdir(parents=True, exist_ok=True)
 
+    # Macro features нэг удаа ачаалж бүх тикерт нэмнэ
+    macro_features: pd.DataFrame | None = None
+    if macro_path and Path(macro_path).exists():
+        macro_df = pd.read_parquet(macro_path)
+        macro_features = build_macro_features(macro_df, norm_window=norm_window)
+        logger.info(f"Macro features: {macro_features.shape[1]} bagana achaalav")
+    else:
+        logger.info("Macro features: oldsonguyi — zuruu 25 feature ashiglana")
+
     for ticker in tickers:
         path = Path(processed_dir) / f"{ticker}.parquet"
         if not path.exists():
-            logger.warning(f"{ticker}: processed өгөгдөл олдсонгүй — алгасав")
+            logger.warning(f"{ticker}: processed data oldsongui — algasav")
             continue
         df = pd.read_parquet(path)
         features = compute_features_for_ticker(df, norm_window=norm_window)
+
+        if macro_features is not None:
+            # Date index-aar left join — stock trading days дээр macro align хийнэ
+            joined = features.join(macro_features, how="left")
+            joined[macro_features.columns] = joined[macro_features.columns].ffill()
+            features = joined
+
         features.to_parquet(out / f"{ticker}.parquet")
-        logger.info(f"{ticker}: {features.shape[1]} feature тооцооллоо")
+        logger.info(f"{ticker}: {features.shape[1]} feature toolollood")
 
     # Хосолсон корреляц
     corr_df = compute_cross_correlation(tickers, processed_dir, window=corr_window)
     if not corr_df.empty:
         corr_df.to_parquet(out / "_cross_correlation.parquet")
-        logger.info(f"Корреляц: {corr_df.shape[1]} хос тооцооллоо")
+        logger.info(f"Correlation: {corr_df.shape[1]} khos toolollood")

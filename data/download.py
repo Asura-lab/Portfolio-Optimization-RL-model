@@ -8,6 +8,13 @@ import yfinance as yf
 
 logger = logging.getLogger(__name__)
 
+# Macro economic indicators: VIX, 10Y Treasury yield, 3M T-bill rate
+MACRO_TICKERS: dict[str, str] = {
+    "^VIX": "vix_raw",
+    "^TNX": "yield_10y_raw",
+    "^IRX": "yield_3m_raw",
+}
+
 
 def load_config(config_path: str = "configs/data_config.yaml") -> dict:
     """YAML тохиргооны файл уншина."""
@@ -56,6 +63,31 @@ def download_all(config: dict, output_dir: str = "data/raw") -> None:
             continue
         df.to_parquet(out_path)
         logger.info(f"{ticker}: {len(df)} мөр → {out_path}")
+
+
+def download_macro(start: str, end: str, out_dir: str = "data/raw") -> pd.DataFrame:
+    """VIX, 10Y Treasury болон 3M T-bill өгөгдлийг yfinance-ээс татна."""
+    out_path = Path(out_dir) / "macro.parquet"
+    if out_path.exists():
+        logger.info("macro: аль хэдийн татагдсан — алгасав")
+        return pd.read_parquet(out_path)
+
+    frames: dict[str, pd.Series] = {}
+    for ticker, col_name in MACRO_TICKERS.items():
+        df = download_ticker(ticker, start, end)
+        if not df.empty:
+            frames[col_name] = df["Close"]
+        else:
+            logger.warning(f"{ticker}: хоосон өгөгдөл — алгасав")
+
+    if not frames:
+        logger.warning("macro: бүх тикер хоосон, хадгалсангүй")
+        return pd.DataFrame()
+
+    macro_df = pd.DataFrame(frames).ffill().bfill()
+    macro_df.to_parquet(out_path)
+    logger.info(f"macro: {len(macro_df)} мөр, {len(frames)} багана → {out_path}")
+    return macro_df
 
 
 if __name__ == "__main__":

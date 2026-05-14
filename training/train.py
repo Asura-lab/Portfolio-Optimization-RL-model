@@ -7,6 +7,7 @@ import mlflow
 import torch
 import yaml
 from stable_baselines3 import PPO
+from stable_baselines3.common.monitor import Monitor
 from stable_baselines3.common.vec_env import DummyVecEnv, VecNormalize
 
 from envs.portfolio_env import PortfolioEnv
@@ -35,7 +36,7 @@ def _split_episode_length(env_cfg: dict, split: str) -> int:
 def make_train_env(env_cfg: dict):
     """Тренинг орчин үүсгэх factory функц."""
     def _factory():
-        return PortfolioEnv(
+        env = PortfolioEnv(
             tickers=env_cfg["tickers"],
             split="train",
             lookback=env_cfg["lookback"],
@@ -50,6 +51,7 @@ def make_train_env(env_cfg: dict):
             splits_dir=env_cfg.get("splits_dir", "data/splits"),
             processed_dir=env_cfg.get("processed_dir", "data/processed"),
         )
+        return Monitor(env)
     return _factory
 
 
@@ -155,11 +157,13 @@ def train(
         mlflow.log_params({**ppo_cfg, "env_mode": env_mode, "n_assets": n_assets,
                            "n_features": n_features, "device": device})
 
+        log_path = f"results/training_log_{_run_name}.csv"
         callback = PortfolioCallback(
             val_env=val_env,
             eval_freq=tr_cfg["eval_freq"],
             patience=tr_cfg["early_stopping_patience"],
             checkpoint_dir="models/checkpoints",
+            log_path=log_path,
             verbose=1,
         )
 

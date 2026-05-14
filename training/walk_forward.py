@@ -7,6 +7,7 @@ import mlflow
 import pandas as pd
 import yaml
 from stable_baselines3 import PPO
+from stable_baselines3.common.monitor import Monitor
 from stable_baselines3.common.vec_env import DummyVecEnv, VecNormalize
 
 from envs.portfolio_env import PortfolioEnv
@@ -134,7 +135,7 @@ def train_fold(
     logger.info(f"[{name}] train_ep_len={train_ep_len}, val_ep_len={val_ep_len}")
 
     def _make_train_env():
-        return PortfolioEnv(
+        env = PortfolioEnv(
             tickers=tickers,
             split=train_split,
             lookback=env_cfg["lookback"],
@@ -148,6 +149,7 @@ def train_fold(
             random_start=True,
             splits_dir=splits_dir,
         )
+        return Monitor(env)
 
     vec_env = DummyVecEnv([_make_train_env] * tr_cfg["n_envs"])
     vec_env = VecNormalize(vec_env, norm_obs=False, norm_reward=True, gamma=ppo_cfg["gamma"])

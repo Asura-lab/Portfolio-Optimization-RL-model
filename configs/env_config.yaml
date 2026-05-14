@@ -14,7 +14,7 @@ simple:
 # Walk-forward + бүх 25 feature, 10 хөрөнгө (CPU-д хурдан)
 full_10:
   tickers: [AAPL, MSFT, GOOGL, AMZN, NVDA, SPY, QQQ, JPM, GLD, TLT]
-  lookback: 20
+  lookback: 60
   episode_length: 252
   transaction_cost: 0.001
   slippage: 0.0005

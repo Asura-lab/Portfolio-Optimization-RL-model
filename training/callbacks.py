@@ -45,6 +45,7 @@ class PortfolioCallback(BaseCallback):
         self._no_improve_steps: int = 0
         self._ep_rewards: list[float] = []
         self._ep_lengths: list[int] = []
+        self._last_eval_timestep: int = -1  # давхардал хааж
 
         if self.log_path:
             self.log_path.parent.mkdir(parents=True, exist_ok=True)
@@ -72,6 +73,10 @@ class PortfolioCallback(BaseCallback):
 
     def _run_evaluation(self) -> None:
         """Validation орчин дээр нэг бүтэн эпизод ажиллуулж Sharpe тооцоолно."""
+        if self.num_timesteps == self._last_eval_timestep:
+            return
+        self._last_eval_timestep = self.num_timesteps
+
         obs, _ = self.val_env.reset()
         portfolio_values = [self.val_env.initial_capital]
         terminated = truncated = False

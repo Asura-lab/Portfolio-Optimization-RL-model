@@ -1,12 +1,13 @@
 """Бүрэн өгөгдлийн pipeline: татах → цэвэрлэх → feature → хуваах."""
 import logging
 import time
+from pathlib import Path
 
 import mlflow
 import yaml
 
 from data.clean import process_all
-from data.download import download_all, get_all_tickers, load_config
+from data.download import download_all, download_macro, get_all_tickers, load_config
 from data.features import build_feature_dataset
 from data.split import split_and_save
 
@@ -35,8 +36,13 @@ def run_pipeline(config_path: str = "configs/data_config.yaml") -> list[str]:
 
         # Алхам 1: Татах
         t0 = time.time()
-        logger.info("━━━ Алхам 1: Өгөгдөл татаж байна ━━━")
+        logger.info("Step 1: Downloading data")
         download_all(config, paths["raw"])
+        download_macro(
+            start=config["data"]["start_date"],
+            end=config["data"]["end_date"],
+            out_dir=paths["raw"],
+        )
         mlflow.log_metric("download_seconds", time.time() - t0)
 
         # Алхам 2: Цэвэрлэх
@@ -56,12 +62,14 @@ def run_pipeline(config_path: str = "configs/data_config.yaml") -> list[str]:
         # Алхам 3: Feature engineering
         t0 = time.time()
         logger.info("━━━ Алхам 3: Feature тооцоолж байна ━━━")
+        macro_path = str(Path(paths["raw"]) / "macro.parquet")
         build_feature_dataset(
             valid_tickers,
             processed_dir=paths["processed"],
             engineered_dir=paths["engineered"],
             norm_window=feat_cfg["normalization_window"],
             corr_window=feat_cfg["rolling_corr_window"],
+            macro_path=macro_path,
         )
         mlflow.log_metric("feature_seconds", time.time() - t0)
 

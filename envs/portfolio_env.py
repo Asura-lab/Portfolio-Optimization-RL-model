@@ -1,5 +1,6 @@
 """Портфолио арилжааны Gymnasium орчин."""
 import logging
+from collections import deque
 from pathlib import Path
 from typing import Optional
 
@@ -45,6 +46,7 @@ class PortfolioEnv(gym.Env):
         splits_dir: str = "data/splits",
         processed_dir: str = "data/processed",
         render_mode: Optional[str] = None,
+        sharpe_window: int = 20,
     ) -> None:
         super().__init__()
 
@@ -62,6 +64,7 @@ class PortfolioEnv(gym.Env):
         self.simple_features = simple_features
         self.random_start = random_start
         self.render_mode = render_mode
+        self.sharpe_window = sharpe_window
 
         self._load_data(splits_dir, processed_dir)
         self._setup_spaces()
@@ -72,6 +75,7 @@ class PortfolioEnv(gym.Env):
         self._portfolio_value: float = initial_capital
         self._peak_value: float = initial_capital
         self._weights: np.ndarray = self._cash_weights()
+        self._ret_buffer: deque = deque(maxlen=sharpe_window)
 
     # ── Өгөгдөл ачаалах ─────────────────────────────────────────────────────────
 
@@ -162,6 +166,7 @@ class PortfolioEnv(gym.Env):
         self._portfolio_value = self.initial_capital
         self._peak_value = self.initial_capital
         self._weights = self._cash_weights()
+        self._ret_buffer.clear()
 
         return self._get_obs(), self._info()
 
@@ -197,7 +202,16 @@ class PortfolioEnv(gym.Env):
             (self._peak_value - self._portfolio_value) / (self._peak_value + 1e-8)
         )
 
-        reward = float(self.alpha * log_ret - self.beta * tc - self.gamma * drawdown)
+        # Rolling Sharpe reward — буфер дүүрсний дараа log_ret-ийн оронд ашиглана
+        self._ret_buffer.append(log_ret)
+        if len(self._ret_buffer) >= 10:
+            rets = np.asarray(self._ret_buffer)
+            sharpe_approx = float(rets.mean() / (rets.std() + 1e-8) * np.sqrt(252))
+            base = sharpe_approx
+        else:
+            base = log_ret * 252  # Жилийн хэмжүүрт оруулах (Sharpe-тай ойролцоо масштаб)
+
+        reward = float(self.alpha * base - self.beta * tc - self.gamma * drawdown)
 
         # Зах зээлийн хөдөлгөөний дараа жин drift хийнэ
         drifted = new_w * (1.0 + ret_ext)
