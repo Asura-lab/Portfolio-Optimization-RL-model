@@ -1,0 +1,35 @@
+assets:
+  tech: [AAPL, MSFT, GOOGL, AMZN, NVDA, META]
+  finance: [JPM, BAC, GS]
+  health: [JNJ, UNH, PFE]
+  energy: [XOM, CVX]
+  etf: [SPY, QQQ, TLT, GLD]
+
+data:
+  start_date: "2010-01-01"
+  end_date: "2024-12-31"
+  interval: "1d"
+
+splits:
+  train_start: "2010-01-01"
+  train_end: "2018-12-31"
+  val_start: "2019-01-01"
+  val_end: "2020-12-31"
+  test_start: "2021-01-01"
+  test_end: "2024-12-31"
+
+features:
+  lookback_window: 60
+  rolling_corr_window: 60
+  normalization_window: 252
+  outlier_threshold: 0.20
+
+quality:
+  max_missing_pct: 0.01
+  min_history_days: 252
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  engineered: "data/engineered"
+  splits: "data/splits"

@@ -1,0 +1,31 @@
+# Өгөгдөл (хэмжээний улмаас git-д оруулахгүй)
+data/raw/
+data/processed/
+data/engineered/
+data/splits/
+mlruns/
+mlflow.db
+
+# Модель
+models/checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Орчны хувьсагч
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
